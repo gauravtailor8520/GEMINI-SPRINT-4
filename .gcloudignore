@@ -1,0 +1,14 @@
+.venv/
+.env
+.env.*
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+data/
+frontend/
+tests/
+docs/

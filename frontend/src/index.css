@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fp-coconut: #e7ebf4;
+  --fp-simplicity: #ced1dc;
+  --fp-mauve: #b4a6a8;
+  --fp-smoke: #756b70;
+  --fp-wood: #534444;
+  --fp-cold-dark: #133f4b;
+}
+
+@layer base {
+  body {
+    background-color: var(--fp-coconut);
+    color: var(--fp-cold-dark);
+    @apply dark:bg-slate-950 dark:text-slate-100;
+  }
+
+  input,
+  select,
+  textarea {
+    border-color: var(--fp-simplicity);
+    color: var(--fp-cold-dark);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
